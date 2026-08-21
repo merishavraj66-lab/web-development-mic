@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Microsoft Learning Path Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎯 Microsoft Learning Path Tracker</h1>
+      <p class="subtitle">Track free Microsoft certifications and get AI-guided next steps</p>
+    </header>
+
+    <!-- Domain Picker -->
+    <section id="domain-picker" class="card">
+      <h2>Choose your goal</h2>
+      <div id="domain-buttons" class="domain-buttons">
+        <!-- Domain buttons injected by JS -->
+      </div>
+    </section>
+
+    <!-- Path View -->
+    <section id="path-view" class="card hidden">
+      <div class="path-header">
+        <h2 id="path-title">Your Path</h2>
+        <button id="back-btn" class="link-btn">← Change domain</button>
+      </div>
+      <div id="cert-list" class="cert-list">
+        <!-- Cert cards injected by JS -->
+      </div>
+    </section>
+
+    <!-- AI Explanation Box -->
+    <div id="ai-box" class="ai-box hidden">
+      <div id="ai-loading" class="hidden">🤖 Thinking about your next step...</div>
+      <div id="ai-text"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6fb;
+  margin: 0;
+  padding: 24px;
+  color: #1a1a1a;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+header h1 {
+  margin: 0;
+  color: #0078d4;
+}
+
+#domain-picker {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.domain-btn {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: 2px solid #0078d4;
+  background: white;
+  color: #0078d4;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.domain-btn.active,
+.domain-btn:hover {
+  background: #0078d4;
+  color: white;
+}
+
+#path-view {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+#domain-title {
+  text-align: center;
+  color: #333;
+}
+
+.cert-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 14px;
+  border-left: 6px solid gray;
+  background: white;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.cert-card.completed { border-left-color: #16a34a; }
+.cert-card.available { border-left-color: #0078d4; }
+.cert-card.locked    { border-left-color: #b0b0b0; opacity: 0.6; }
+
+.cert-name { font-weight: 600; margin-bottom: 4px; }
+
+.cert-status {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.cert-status.completed { color: #16a34a; }
+.cert-status.available { color: #0078d4; }
+.cert-status.locked    { color: #888; }
+
+button.complete-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #0078d4;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button.complete-btn:hover { background: #005ea6; }
+
+a.cert-link {
+  font-size: 0.8rem;
+  display: block;
+  margin-top: 4px;
+  color: #0078d4;
+}
+
+#ai-box {
+  max-width: 700px;
+  margin: 20px auto 0;
+  background: #fff8e1;
+  border: 1px solid #ffe08a;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.hidden { display: none; }

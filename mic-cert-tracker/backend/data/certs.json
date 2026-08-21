@@ -1,0 +1,97 @@
+{
+  "cloud": {
+    "label": "Cloud",
+    "goal": "I want to get into cloud",
+    "certs": [
+      {
+        "id": "az900",
+        "name": "AZ-900: Azure Fundamentals",
+        "description": "Core cloud concepts and basic Azure services. The starting point for everything Azure.",
+        "prereq": null,
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/"
+      },
+      {
+        "id": "az104",
+        "name": "AZ-104: Azure Administrator Associate",
+        "description": "Manage Azure identities, storage, virtual networks, and compute resources.",
+        "prereq": "az900",
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/"
+      },
+      {
+        "id": "az204",
+        "name": "AZ-204: Azure Developer Associate",
+        "description": "Design, build, and maintain applications on Azure.",
+        "prereq": "az104",
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-developer/"
+      },
+      {
+        "id": "az305",
+        "name": "AZ-305: Azure Solutions Architect Expert",
+        "description": "Design infrastructure, data, and business solutions on Azure at an expert level.",
+        "prereq": "az204",
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/"
+      }
+    ]
+  },
+  "ai-data": {
+    "label": "AI / Data",
+    "goal": "I want to get into AI/data",
+    "certs": [
+      {
+        "id": "ai900",
+        "name": "AI-900: Azure AI Fundamentals",
+        "description": "Basic concepts of AI and machine learning, and how Azure implements them.",
+        "prereq": null,
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/"
+      },
+      {
+        "id": "dp900",
+        "name": "DP-900: Azure Data Fundamentals",
+        "description": "Core data concepts including relational, non-relational, and analytics workloads on Azure.",
+        "prereq": "ai900",
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/"
+      },
+      {
+        "id": "dp100",
+        "name": "DP-100: Azure Data Scientist Associate",
+        "description": "Run data science workloads on Azure using machine learning techniques.",
+        "prereq": "dp900",
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-scientist/"
+      },
+      {
+        "id": "ai102",
+        "name": "AI-102: Azure AI Engineer Associate",
+        "description": "Build and deploy AI solutions using Azure Cognitive Services and Azure OpenAI.",
+        "prereq": "dp100",
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/"
+      }
+    ]
+  },
+  "security": {
+    "label": "Security",
+    "goal": "I want to get into security",
+    "certs": [
+      {
+        "id": "sc900",
+        "name": "SC-900: Security, Compliance, and Identity Fundamentals",
+        "description": "Basic concepts of security, compliance, and identity across Microsoft services.",
+        "prereq": null,
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/"
+      },
+      {
+        "id": "sc300",
+        "name": "SC-300: Identity and Access Administrator Associate",
+        "description": "Design and implement identity and access management solutions.",
+        "prereq": "sc900",
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/"
+      },
+      {
+        "id": "sc200",
+        "name": "SC-200: Security Operations Analyst Associate",
+        "description": "Investigate, respond to, and hunt for threats using Microsoft security tools.",
+        "prereq": "sc300",
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/"
+      }
+    ]
+  }
+}

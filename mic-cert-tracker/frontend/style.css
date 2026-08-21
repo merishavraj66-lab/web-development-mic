@@ -1,0 +1,138 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: #0f1729;
+  color: #e2e8f0;
+  min-height: 100vh;
+  padding: 24px 16px;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+header h1 { font-size: 1.6rem; margin-bottom: 6px; }
+.subtitle { color: #94a3b8; font-size: 0.95rem; }
+
+.card {
+  background: #1a2438;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #2a3654;
+}
+
+.hidden { display: none !important; }
+
+.domain-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.domain-btn {
+  flex: 1;
+  min-width: 140px;
+  background: #24314f;
+  border: 1px solid #3b4a70;
+  color: #e2e8f0;
+  padding: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: 0.15s ease;
+}
+.domain-btn:hover { background: #2f3f66; border-color: #5b7cf0; }
+
+.path-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #5b7cf0;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.cert-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cert-card {
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid #2a3654;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.cert-info h3 { font-size: 1rem; margin-bottom: 4px; }
+.cert-info p { font-size: 0.85rem; color: #94a3b8; }
+
+.badge {
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.cert-card.completed { border-color: #22c55e; background: #132a1c; }
+.badge.completed { background: #16532c; color: #4ade80; }
+
+.cert-card.available { border-color: #5b7cf0; background: #172038; }
+.badge.available { background: #1e3a8a; color: #93c5fd; }
+
+.cert-card.locked { opacity: 0.5; }
+.badge.locked { background: #374151; color: #9ca3af; }
+
+.cert-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.complete-btn {
+  background: #5b7cf0;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.complete-btn:hover { background: #4a68d6; }
+
+.learn-link {
+  font-size: 0.8rem;
+  color: #93c5fd;
+  text-decoration: none;
+}
+.learn-link:hover { text-decoration: underline; }
+
+.ai-box {
+  background: #172038;
+  border: 1px solid #5b7cf0;
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
